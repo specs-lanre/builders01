@@ -352,7 +352,7 @@ button {
     .hero-banner {
       padding: 165px 0; } }
   .hero-banner.project-bg {
-    background: url("../img/project-bg.png") left center no-repeat;
+    background: url("https://specs-lanre.github.io/builders01/assets//images/hero-1.png") left center no-repeat;
     background-size: cover; }
 
 .breadcrumb {
